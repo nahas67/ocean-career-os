@@ -1,0 +1,6 @@
+{
+  "name": "Ocean Career OS",
+  "description": "Personal Phase 1 AI career mission control with job discovery radar, grounded CV tailoring and fact-checking, supervised apply sprint queue, and inbox call prep.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
